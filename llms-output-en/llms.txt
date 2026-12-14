@@ -1,0 +1,89 @@
+# AI Factory Austria AI:AT
+
+> AI Factory Austria AI:AT is Austria's national AI Factory under the EuroHPC Joint Undertaking and one of 19 AI Factories in Europe. It helps companies, the public sector and research use AI effectively, with access to European high-performance computing, advice, training and a coworking hub in Vienna.
+
+AI:AT is jointly led by AIT Austrian Institute of Technology and Advanced Computing Austria (ACA). The consortium also includes TU Wien, University of Vienna, BOKU University, University of Innsbruck, TU Graz, Johannes Kepler University Linz (JKU), Institute of Science and Technology Austria (ISTA), the Austrian Academy of Sciences (ÖAW), INiTS and EODC.
+
+Notes for reading this site:
+
+- The official name is "AI Factory Austria AI:AT", short "AI:AT". Please keep this spelling in every language.
+- The website is available in German (https://ai-at.eu/) and English (https://ai-at.eu/en/). The links below point to the English pages; the main German pages are listed in their own section.
+- Each entry in the Services section links to a Markdown description of that service, covering audience, eligibility, how to apply, costs and contact. These are AI:AT's reviewed, official service descriptions.
+- All services are free of charge for eligible organisations. A valid UID number (VAT ID) is required to use AI:AT services. Dates, places and conditions change, so please check the linked page before quoting them.
+- AI Factory Austria AI:AT is co-funded by the European High-Performance Computing Joint Undertaking (JU) under grant agreement No 101253078. The JU receives support from the Horizon Europe programme of the European Union and Austria (BMIMI/FFG).
+
+## About
+
+- [AI Factory Austria AI:AT](https://ai-at.eu/en/): Start page with an overview of services, news and events
+- [About us](https://ai-at.eu/en/about-us/): Vision, mission and goals, leadership team, consortium partners, press and careers
+- [European Network](https://ai-at.eu/en/about-us/european-network/): The network of the EU and the EuroHPC Joint Undertaking with all AI Factories and Antennas
+- [Partners](https://ai-at.eu/en/partners/): Research institutions, businesses and public sector organisations working with AI:AT
+- [FAQ](https://ai-at.eu/en/faq/): Answers on services, getting started, costs, EuroHPC computing power, the Coworking Hub, training and contact
+- [Contact](https://ai-at.eu/en/contact/): Contact form by topic, from general enquiries and support to bundles and training
+
+## Services
+
+- [Services](https://ai-at.eu/en/services/): All services at a glance, from advice and training to access to European HPC infrastructure
+- [AI Advisory & Orientation](https://ai-at.eu/llms/services/ai-advisory-orientation.md): Guidance for organizations on adopting AI solutions and addressing their AI challenges.
+- [Exclusive access to the European HPC infrastructure](https://ai-at.eu/llms/services/exclusive-access-to-the-european-hpc-infrastructure.md): Free access to European HPC infrastructure for companies implementing AI projects.
+- [AI & Data Implementation](https://ai-at.eu/llms/services/ai-data-implementation.md)
+- [AI Adoption & Innovation Services](https://ai-at.eu/llms/services/ai-adoption-innovation-services.md)
+- [Community & Ecosystem Services](https://ai-at.eu/llms/services/community-ecosystem-services.md): Resources and opportunities for AI enthusiasts and professionals.
+- [Learning & Skill Development](https://ai-at.eu/llms/services/learning-skill-development.md)
+- [Trustworthy AI](https://ai-at.eu/llms/services/trustworthy-ai.md): Guidance for responsible AI use through legal and ethical support for practitioners.
+- [Copyright Law](https://ai-at.eu/llms/services/trustworthy-ai-copyright-law.md): Guidance on copyright law for AI training and outputs for professionals in the field.
+- [Transparency Primer on Article 50 AI Act](https://ai-at.eu/llms/services/trustworthy-ai-transparency.md): A primer for start-ups on transparency obligations under the AI Act.
+- [Ethics Check List](https://ai-at.eu/llms/services/trustworthy-ai-ethics-check-list.md): Self-assessment tool for evaluating the ethical implications of AI projects.
+- [AI Implementation Tracks](https://ai-at.eu/llms/services/bundles.md): AI implementation tracks tailored for different company sizes and leadership roles.
+- [Start AI](https://ai-at.eu/llms/services/bundles-start-ai.md): A workshop and course for businesses to explore AI potentials and use cases.
+- [Build AI](https://ai-at.eu/llms/services/bundles-build-ai.md): A workshop for those with AI basics to refine ideas and develop AI projects.
+- [Scale AI](https://ai-at.eu/llms/services/bundles-scale-ai.md): Scale AI supports businesses in implementing AI use cases effectively.
+- [Start-Build-Scale Track](https://ai-at.eu/llms/services/start-build-scale-track.md): Workshop for small company leaders to learn and implement AI solutions.
+- [Executive Track](https://ai-at.eu/llms/services/executive-track.md): Workshop for managing directors of Austrian companies to steer AI strategies effectively.
+- [Executive Track: Women in Leadership](https://ai-at.eu/llms/services/executive-track-women-in-leadership.md): Two-day workshop for women leaders in Austria to enhance AI knowledge and prioritize use cases.
+
+## High-performance computing
+
+- [HPC Onboarding](https://ai-at.eu/en/hpc-onboarding/): Step-by-step guide in six chapters to accessing European high-performance computing, with the EuroHPC system LEONARDO as the example
+
+## Training and events
+
+- [Trainings](https://ai-at.eu/en/trainings/): Training catalogue with live trainings and self-learning, from AI basics to specialised topics
+- [Events](https://ai-at.eu/en/events/): Upcoming events, webinars and activities of AI:AT and the Austrian AI community
+- [Speakers](https://ai-at.eu/en/speaker/): Experts from the AI:AT team who speak at events
+- [Speaker request](https://ai-at.eu/en/speaker-request/): Request a keynote, talk, panel, moderation or workshop
+- [Event request](https://ai-at.eu/en/event-request/): Host a public AI event at AI:AT in Vienna, rooms for up to 70 people
+
+## Coworking Hub and ecosystem
+
+- [Coworking Hub](https://ai-at.eu/en/coworking/): Workspaces and community for AI talents, startups and researchers in Vienna
+- [Hub Members](https://ai-at.eu/en/aiat-community/): Profiles of the startups and teams working in the AI:AT Coworking Hub
+- [Ecosystem](https://ai-at.eu/en/ecosystem/): News, events and training, the Coworking Hub and its Hub Members, partners and the volunteer programme
+- [Volunteers](https://ai-at.eu/en/ecosystem/volunteers/): Volunteer community that supports events in Vienna
+
+## News and press
+
+- [News](https://ai-at.eu/en/news/): News, press releases and success stories
+- [AI:AT Media Center](https://presse.ai-at.eu/): Press releases, media kit, logos and press contact
+- [AI:AT Insights](https://blog.ai-at.eu/): Blog with methods and results from joint projects, in German and English
+
+## Deutsch
+- [AI Factory Austria AI:AT](https://ai-at.eu/): Startseite
+- [Über uns](https://ai-at.eu/ueber-uns/): Vision, Mission und Ziele, Leadership Team, Konsortialpartner, Presse und offene Stellen
+- [Services](https://ai-at.eu/services/): Alle Services von der Beratung über Trainings bis zum Zugang zur europäischen HPC-Infrastruktur
+- [KI Infrastruktur und Plattformzugang](https://ai-at.eu/services/ki-infrastruktur-und-plattformzugang/): Zugang zur europäischen HPC- und KI-Infrastruktur über AI:AT
+- [Bundles](https://ai-at.eu/services/bundles/): Start AI, Build AI, Scale AI und der Executive Track
+- [Trustworthy AI](https://ai-at.eu/services/trustworthy-ai/): Peergroup Recht, Primer zu Urheberrecht und AI Act, Ethik-Checkliste und Trainings
+- [Trainings](https://ai-at.eu/trainings/): Trainingskatalog mit Live-Trainings und Self-Learning
+- [Events](https://ai-at.eu/events/): Aktuelle Events, Webinare und Veranstaltungen
+- [Coworking Hub](https://ai-at.eu/coworking-hub/): Arbeitsplätze und Community für KI-Talente, Startups und Forschende in Wien
+- [Hub Members](https://ai-at.eu/hub-members/): Profile der Startups und Teams im AI:AT Coworking Hub
+- [News](https://ai-at.eu/news/): News, Presseaussendungen und Success Stories
+- [FAQ](https://ai-at.eu/faq/): Antworten zu Services, Einstieg, Kosten, Rechenleistung, Coworking Hub, Trainings und Kontakt
+- [Kontakt](https://ai-at.eu/kontakt/): Kontaktformular nach Thema
+
+## Optional
+
+- [Jobs](https://ai-at.eu/en/jobs/): Open positions at AI:AT
+- [Privacy policy](https://ai-at.eu/en/privacy-policy/): How AI:AT collects, processes and protects personal data
+- [Sitemap](https://ai-at.eu/sitemap_index.xml): XML sitemap of all pages
